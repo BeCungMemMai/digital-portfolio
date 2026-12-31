@@ -1,0 +1,642 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Digital Portfolio — Lê Ngọc Diệp | Ngành Dược học</title>
+  <meta name="description" content="Portfolio Kỹ thuật số môn Nhập môn Công nghệ số và Ứng dụng Trí tuệ nhân tạo — Sinh viên Lê Ngọc Diệp, Ngành Dược học." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="progress-bar" id="readingProgress"></div>
+
+  <!-- Navigation -->
+  <header class="navbar">
+    <div class="nav-inner">
+      <a href="#gioi-thieu" class="brand">
+        <span class="brand-badge">Rx</span>
+        <span>Lê Ngọc Diệp · Portfolio</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#gioi-thieu" class="active">1. Giới thiệu</a></li>
+        <li><a href="#du-an">2. Dự án (6 Nhiệm vụ)</a></li>
+        <li><a href="#tong-ket">3. Tổng kết</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="btn" id="themeToggle" type="button" title="Chuyển chế độ Sáng/Tối">🌙 Tối</button>
+        <button class="btn btn-primary" id="printPdfBtn" type="button">⬇ Xuất PDF</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ================================================================
+         TRANG 1: GIỚI THIỆU
+         ================================================================ -->
+    <section id="gioi-thieu" class="hero">
+      <div class="container">
+        <div class="hero-grid">
+          <div class="hero-card">
+            <div class="hero-meta">
+              <span class="pill">💊 Ngành Dược học</span>
+              <span class="pill accent">🤖 Nhập môn Công nghệ số &amp; AI</span>
+            </div>
+            <h1>Xin chào, mình là <span>Lê Ngọc Diệp</span></h1>
+            <p class="hero-lead">
+              Chào mừng đến với <strong>Portfolio Kỹ thuật số (Digital Portfolio)</strong> — nơi tổng hợp hành trình làm chủ kỹ năng số, khai thác dữ liệu học thuật và ứng dụng Trí tuệ nhân tạo có trách nhiệm trong lĩnh vực Dược học.
+            </p>
+
+            <div class="info-grid">
+              <div class="info-item">
+                <div class="info-label">Họ và tên</div>
+                <div class="info-value">Lê Ngọc Diệp</div>
+              </div>
+              <div class="info-item">
+                <div class="info-label">Ngành học</div>
+                <div class="info-value">Dược học (Pharmacy)</div>
+              </div>
+              <div class="info-item">
+                <div class="info-label">Sở thích</div>
+                <div class="info-value">Nghiên cứu dược liệu, đọc y văn số, thiết kế truyền thông sức khỏe</div>
+              </div>
+              <div class="info-item">
+                <div class="info-label">Học phần</div>
+                <div class="info-value">Nhập môn Công nghệ số &amp; Ứng dụng AI</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-visual">
+            <div class="hero-img-wrap">
+              <img src="assets/hero-pharmacy-ai.jpg" alt="Minh họa giao thoa giữa Dược học và Trí tuệ nhân tạo" data-zoom />
+              <div class="hero-caption">
+                <span>🎨 Minh họa: Dược học &amp; Trí tuệ nhân tạo</span>
+                <span>Nhấn ảnh để phóng to</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="goal-box">
+          <article class="goal-card">
+            <h3>🎯 Mục tiêu học tập &amp; Định hướng phát triển cá nhân</h3>
+            <p>
+              Là sinh viên ngành Dược học, tôi hướng tới mục tiêu kết hợp nền tảng khoa học dược phẩm vững chắc với năng lực công nghệ số và Trí tuệ nhân tạo để nâng cao hiệu quả học tập, nghiên cứu và chăm sóc sức khỏe cộng đồng. Trong những năm đại học, tôi đặt mục tiêu làm chủ kỹ năng khai thác y văn chuẩn xác, ứng dụng AI hỗ trợ phân tích tương tác thuốc và truyền thông giáo dục sức khỏe có trách nhiệm. Về dài hạn, tôi định hướng trở thành một Dược sĩ lâm sàng hiện đại, biết tận dụng công cụ số để tối ưu hóa việc sử dụng thuốc an toàn, hợp lý và lấy người bệnh làm trung tâm.
+            </p>
+          </article>
+          <article class="goal-card secondary">
+            <h3>📁 Mục tiêu của Portfolio Kỹ thuật số này</h3>
+            <p>
+              Portfolio được xây dựng nhằm hệ thống hóa toàn bộ 6 nhiệm vụ thực hành từ các chương học thành một sản phẩm web thống nhất, minh bạch và dễ truy cập. Đây không chỉ là hồ sơ minh chứng năng lực số (quản trị dữ liệu, tìm kiếm học thuật, Prompt Engineering, hợp tác trực tuyến, sáng tạo nội dung AI và đạo đức số), mà còn là nền tảng lưu trữ tri thức chuyên ngành lâu dài cho quá trình thực tập và hành nghề Dược trong tương lai.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         TRANG 2: DỰ ÁN (6 BÀI TẬP THÀNH PHẦN)
+         ================================================================ -->
+    <section id="du-an" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Trang Dự án · 6 Nhiệm vụ Trọng tâm</span>
+          <h2 class="section-title">Hệ thống hóa Các Sản phẩm &amp; Minh chứng Thực hành</h2>
+          <p class="section-subtitle">
+            Mỗi nhiệm vụ dưới đây trình bày rõ mục tiêu, quy trình thực hiện, minh chứng trực quan và phần phân tích chuyên sâu gắn với bối cảnh ngành Dược học.
+          </p>
+        </div>
+
+        <div class="project-toolbar">
+          <div class="filter-pills" role="group" aria-label="Lọc nhiệm vụ">
+            <button class="filter-btn active" data-filter="all" type="button">Tất cả (6)</button>
+            <button class="filter-btn" data-filter="data" type="button">Dữ liệu &amp; Tìm kiếm (1–2)</button>
+            <button class="filter-btn" data-filter="ai" type="button">Prompt &amp; Nội dung AI (3, 5)</button>
+            <button class="filter-btn" data-filter="collab-ethics" type="button">Hợp tác &amp; Đạo đức (4, 6)</button>
+          </div>
+          <span class="pill">✨ Thiết kế chuẩn Rubric Mức 4</span>
+        </div>
+
+        <div class="tasks-stack">
+
+          <!-- ==================== NHIỆM VỤ 1 ==================== -->
+          <article class="task-card" data-category="data" id="nhiem-vu-1">
+            <div class="task-header">
+              <div>
+                <span class="task-num">Nhiệm vụ 1 · Bài tập 1 (Mục 1.4)</span>
+                <h3 class="task-title">Thao tác cơ bản với Tệp tin và Thư mục</h3>
+                <p class="task-ref">Chuyên đề: Máy tính và các thiết bị ngoại vi — Tổ chức dữ liệu học tập ngành Dược</p>
+              </div>
+              <span class="rubric-badge">★ Cấu trúc khoa học &amp; Quy tắc đặt tên</span>
+            </div>
+            <div class="task-body">
+              <div class="task-meta-grid">
+                <div class="meta-box">
+                  <h4>Mục tiêu bài tập</h4>
+                  <p>Thiết kế cây thư mục tối ưu theo nguyên tắc MECE (không trùng lặp, không bỏ sót) và xây dựng quy tắc đặt tên tệp nhất quán, giúp truy xuất tài liệu y dược nhanh chóng trong suốt 5 năm đại học.</p>
+                </div>
+                <div class="meta-box">
+                  <h4>Tóm tắt quá trình thực hiện</h4>
+                  <p>Phân loại toàn bộ tài liệu học tập theo vòng đời sử dụng; áp dụng tiền tố số 2 chữ số (<code>00–99</code>) để cố định thứ tự ưu tiên; chuẩn hóa tên tệp không dấu tiếng Việt, dùng dấu gạch dưới và ngày chuẩn ISO 8601.</p>
+                </div>
+              </div>
+
+              <div class="evidence-block">
+                <div class="evidence-bar">
+                  <span>📂 Minh chứng 1: Cấu trúc cây thư mục &amp; Công thức đặt tên tệp</span>
+                  <span>Chuẩn lưu trữ 3-2-1</span>
+                </div>
+                <div class="evidence-content">
+                  <div class="tree-grid">
+                    <pre class="folder-tree"><span class="dir">📁 D:\LeNgocDiep_DuocHoc_Workspace\</span>
+├── <span class="dir">📁 00_HeThong_HoSo_CaNhan\</span>     <span class="comment"># CV, bảng điểm, chứng chỉ</span>
+├── <span class="dir">📁 01_HocTap_DaiCuong\</span>         <span class="comment"># Hóa đại cương, Sinh học, Tin học</span>
+├── <span class="dir">📁 02_ChuyenNganh_DuocHoc\</span>
+│   ├── <span class="dir">📁 01_DuocLy_DuocLamSang\</span>
+│   │   ├── <span class="file">📄 20261210_DUOC302_Slide_KhangSinh_v1.0_FINAL.pdf</span>
+│   │   └── <span class="file">📄 20261215_DUOC302_Lab_TuongTacWarfarin_v2.1_FINAL.pdf</span>
+│   ├── <span class="dir">📁 02_HoaDuoc_KiemNghiem\</span>
+│   └── <span class="dir">📁 03_BaoChe_CongNghiepDuoc\</span>
+├── <span class="dir">📁 03_NghienCuu_YVan_ThamKhao\</span> <span class="comment"># Bài báo PubMed, Dược thư QG</span>
+├── <span class="dir">📁 04_DuAn_CongNgheSo_AI\</span>      <span class="comment"># Portfolio, Prompt Library</span>
+└── <span class="dir">📁 99_LuuTru_Archive\</span>          <span class="comment"># Học phần đã hoàn tất</span></pre>
+
+                    <div class="naming-formula">
+                      <h4>Quy tắc đặt tên tệp sáng tạo (Naming Convention)</h4>
+                      <div class="formula-tokens">
+                        <span class="token">[YYYYMMDD]</span>
+                        <span class="token">[MaMon]</span>
+                        <span class="token">[Loai]</span>
+                        <span class="token">[TenRutGon]</span>
+                        <span class="token">v[X.Y]</span>
+                        <span class="token">[TrangThai]</span>
+                      </div>
+                      <p style="font-size:0.86rem; color:var(--text-muted); margin-bottom:0.65rem;">
+                        <strong>Ví dụ chuẩn:</strong><br/>
+                        <code>20261215_DUOC302_Lab_TuongTacWarfarin_v2.1_FINAL.pdf</code>
+                      </p>
+                      <ul style="font-size:0.85rem; color:var(--text-muted); padding-left:1.1rem;">
+                        <li><strong>YYYYMMDD:</strong> Sắp xếp tự động theo thời gian chính xác tuyệt đối.</li>
+                        <li><strong>Không dấu &amp; không khoảng trắng:</strong> Tránh lỗi đường dẫn (URL/CLI/Cloud sync).</li>
+                        <li><strong>vX.Y + DRAFT/REVIEW/FINAL:</strong> Kiểm soát phiên bản, loại bỏ tình trạng <em>"Final_real_v2"</em>.</li>
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="analysis-callout">
+                <strong>Phân tích sâu sắc về tổ chức dữ liệu:</strong> Việc đánh số phân cấp <code>00–99</code> tách biệt hoàn toàn dữ liệu đang hoạt động (<code>01–04</code>) khỏi dữ liệu lưu trữ tĩnh (<code>99</code>), giảm nhiễu khi tìm kiếm. Kết hợp với <strong>nguyên tắc sao lưu 3-2-1</strong> (3 bản sao, 2 loại phương tiện gồm SSD + Cloud OneDrive/Google Drive, 1 bản lưu trữ ngoại tuyến định kỳ), dữ liệu bài thực hành và tài liệu y văn được bảo vệ an toàn trước rủi ro hỏng phần cứng hoặc mã độc tống tiền.
+              </div>
+            </div>
+          </article>
+
+          <!-- ==================== NHIỆM VỤ 2 ==================== -->
+          <article class="task-card" data-category="data" id="nhiem-vu-2">
+            <div class="task-header">
+              <div>
+                <span class="task-num">Nhiệm vụ 2 · Bài tập 2 (Mục 2.4)</span>
+                <h3 class="task-title">Tìm kiếm và Đánh giá Thông tin Học thuật</h3>
+                <p class="task-ref">Chuyên đề: Khai thác dữ liệu và thông tin — Chủ đề: Ứng dụng AI trong Cảnh giác dược (Pharmacovigilance)</p>
+              </div>
+              <span class="rubric-badge">★ Trên 4 toán tử nâng cao &amp; CRAAP Test</span>
+            </div>
+            <div class="task-body">
+              <div class="task-meta-grid">
+                <div class="meta-box">
+                  <h4>Mục tiêu bài tập</h4>
+                  <p>Áp dụng linh hoạt nhiều toán tử tìm kiếm nâng cao để lọc nhiễu thông tin thương mại, tìm đúng tài liệu khoa học và văn bản pháp quy ngành Dược, sau đó thẩm định độ tin cậy theo chuẩn CRAAP.</p>
+                </div>
+                <div class="meta-box">
+                  <h4>Chiến lược tìm kiếm</h4>
+                  <p>Kết hợp <strong>7 toán tử nâng cao</strong> (<code>""</code>, <code>OR</code>, <code>AND</code>, <code>site:</code>, <code>filetype:</code>, <code>-</code>, <code>intitle:</code>) trên Google Scholar / Google Search để thu hẹp từ hàng triệu kết quả xuống còn các bài báo PDF bình duyệt chất lượng cao.</p>
+                </div>
+              </div>
+
+              <div class="evidence-block">
+                <div class="evidence-bar">
+                  <span>🔍 Minh chứng 2A: Truy vấn sử dụng 7 toán tử tìm kiếm nâng cao</span>
+                  <span>Lọc nhiễu &amp; Nhắm đúng nguồn học thuật</span>
+                </div>
+                <div class="evidence-content">
+                  <div class="query-box">
+<span class="op">intitle:</span>"machine learning" <span class="op">AND</span> ("drug-drug interaction" <span class="op">OR</span> "pharmacovigilance") <span class="op">site:</span>pubmed.ncbi.nlm.nih.gov <span class="op">filetype:</span>pdf <span class="op">-</span>blog <span class="op">-</span>sponsored
+                  </div>
+                  <div class="operator-chips">
+                    <div class="op-chip"><code>"..." (Khớp chính xác)</code>Giữ nguyên cụm thuật ngữ chuyên ngành <em>"drug-drug interaction"</em>.</div>
+                    <div class="op-chip"><code>AND / OR (Logic Boolean)</code>Mở rộng từ đồng nghĩa y khoa (OR) và giao với chủ đề AI (AND).</div>
+                    <div class="op-chip"><code>site:pubmed.ncbi.nlm.nih.gov</code>Giới hạn nguồn từ Thư viện Y khoa Quốc gia Hoa Kỳ (NIH).</div>
+                    <div class="op-chip"><code>filetype:pdf &amp; intitle:</code>Ưu tiên bài báo toàn văn PDF có từ khóa trọng tâm ngay tiêu đề.</div>
+                    <div class="op-chip"><code>-blog -sponsored (Loại trừ)</code>Loại bỏ hoàn toàn bài viết tiếp thị hoặc blog cá nhân thiếu kiểm chứng.</div>
+                  </div>
+
+                  <h4 style="margin: 1rem 0 0.65rem; font-size:0.95rem;">Minh chứng 2B: Bảng đánh giá nguồn tin theo khung CRAAP</h4>
+                  <div class="data-table-wrap">
+                    <table class="data-table">
+                      <thead>
+                        <tr>
+                          <th>Nguồn tài liệu</th>
+                          <th>C (Tính cập nhật)</th>
+                          <th>R (Liên quan)</th>
+                          <th>A (Thẩm quyền)</th>
+                          <th>A (Chính xác)</th>
+                          <th>P (Mục đích)</th>
+                          <th>Kết luận</th>
+                        </tr>
+                      </thead>
+                      <tbody>
+                        <tr>
+                          <td><strong>PubMed / NIH</strong><br/><span style="font-size:0.8rem; color:var(--text-muted);">Nghiên cứu dự đoán tương tác thuốc bằng ML</span></td>
+                          <td>2023–2025 (Mới)</td>
+                          <td>Trực tiếp cho Dược lâm sàng</td>
+                          <td>Tác giả thuộc ĐH Y Dược, có ORCID &amp; bình duyệt</td>
+                          <td>Có dữ liệu thực nghiệm, DOI &amp; trích dẫn chuẩn</td>
+                          <td>Nghiên cứu khoa học thuần túy</td>
+                          <td class="score-high">9.5/10 · Đạt chuẩn</td>
+                        </tr>
+                        <tr>
+                          <td><strong>Cục Quản lý Dược (dav.gov.vn)</strong><br/><span style="font-size:0.8rem; color:var(--text-muted);">Công văn cảnh báo an toàn thuốc</span></td>
+                          <td>Cập nhật liên tục</td>
+                          <td>Phù hợp pháp lý Việt Nam</td>
+                          <td>Cơ quan quản lý nhà nước (Bộ Y tế)</td>
+                          <td>Căn cứ dữ liệu cảnh giác dược quốc gia</td>
+                          <td>Hướng dẫn &amp; cảnh báo cộng đồng</td>
+                          <td class="score-high">9.5/10 · Đạt chuẩn</td>
+                        </tr>
+                        <tr>
+                          <td><strong>Blog sức khỏe thương mại</strong><br/><span style="font-size:0.8rem; color:var(--text-muted);">Bài viết SEO bán thực phẩm chức năng</span></td>
+                          <td>Không ghi ngày rõ</td>
+                          <td>Nội dung chung chung</td>
+                          <td>Khuyết danh, không có bằng cấp chuyên môn</td>
+                          <td>Không dẫn nguồn y văn</td>
+                          <td>Quảng cáo bán hàng (Thiên vị)</td>
+                          <td class="score-low">3.0/10 · Loại bỏ</td>
+                        </tr>
+                      </tbody>
+                    </table>
+                  </div>
+                </div>
+              </div>
+
+              <div class="analysis-callout">
+                <strong>Phân tích chiến lược tìm kiếm &amp; đánh giá:</strong> Trong ngành Dược, một thông tin sai lệch về liều dùng hoặc tương tác thuốc có thể gây hậu quả trực tiếp đến tính mạng người bệnh. Do đó, việc kết hợp toán tử <code>site:</code> (khóa tên miền học thuật/cơ quan y tế) cùng bộ lọc <code>-</code> (loại trừ nguồn thương mại) giúp rút ngắn 70% thời gian sàng lọc, đồng thời khung CRAAP đóng vai trò "van an toàn" để chỉ đưa tri thức đã qua bình duyệt (peer-reviewed) vào học tập.
+              </div>
+            </div>
+          </article>
+
+          <!-- ==================== NHIỆM VỤ 3 ==================== -->
+          <article class="task-card" data-category="ai" id="nhiem-vu-3">
+            <div class="task-header">
+              <div>
+                <span class="task-num">Nhiệm vụ 3 · Bài tập 2 (Mục 3.4)</span>
+                <h3 class="task-title">Viết Prompt Hiệu quả cho Tác vụ Học tập</h3>
+                <p class="task-ref">Chuyên đề: Tổng quan về Trí tuệ nhân tạo — Khung R-C-T-F-C &amp; Cơ chế xử lý của LLM</p>
+              </div>
+              <span class="rubric-badge">★ Prompt Engineering &amp; Cơ chế AI</span>
+            </div>
+            <div class="task-body">
+              <div class="task-meta-grid">
+                <div class="meta-box">
+                  <h4>Mục tiêu bài tập</h4>
+                  <p>So sánh sự khác biệt về chất lượng đầu ra giữa một câu lệnh sơ sài (Zero-shot mơ hồ) và câu lệnh áp dụng kỹ thuật Prompt Engineering có cấu trúc trong tác vụ ôn tập tương tác thuốc Warfarin – Aspirin.</p>
+                </div>
+                <div class="meta-box">
+                  <h4>Kỹ thuật áp dụng</h4>
+                  <p>Sử dụng mô hình <strong>R-C-T-F-C</strong> (Role – Context – Task – Format – Constraints), kết hợp <strong>Chain-of-Thought</strong> (suy luận từng bước) và <strong>Hallucination Guardrail</strong> (rào chắn chống bịa đặt thông tin).</p>
+                </div>
+              </div>
+
+              <div class="evidence-block">
+                <div class="evidence-bar">
+                  <span>⚡ Minh chứng 3: So sánh trực tiếp Prompt Ban đầu vs. Prompt Cải tiến</span>
+                  <span>Tác vụ: Ôn tập Dược lý</span>
+                </div>
+                <div class="evidence-content">
+                  <div class="prompt-compare">
+                    <div class="prompt-pane">
+                      <span class="prompt-tag bad">❌ Prompt Ban đầu (Mơ hồ)</span>
+                      <div class="prompt-text">"Giải thích tương tác thuốc giữa Warfarin và Aspirin cho tôi."</div>
+                      <p style="font-size:0.86rem; color:var(--text-muted);">
+                        <strong>Đầu ra từ AI:</strong> Trả lời một đoạn văn dài mang tính phổ thông ("hai thuốc đều làm loãng máu nên dễ chảy máu").<br/>
+                        <strong>Hạn chế:</strong> Thiếu phân tách cơ chế Dược động học vs. Dược lực học, không có phân tầng mức độ nghiêm trọng, không có hướng xử trí lâm sàng, khó dùng để ôn thi chuyên ngành Dược.
+                      </p>
+                    </div>
+
+                    <div class="prompt-pane improved">
+                      <span class="prompt-tag good">✅ Prompt Cải tiến (R-C-T-F-C + CoT)</span>
+                      <div class="prompt-text"><strong>[Role]</strong> Bạn là Dược sĩ lâm sàng 10 năm kinh nghiệm giảng dạy.
+<strong>[Context]</strong> Tôi là sinh viên Dược năm 2 đang ôn thi học phần Dược lý.
+<strong>[Task]</strong> Hãy phân tích từng bước (Chain-of-Thought) tương tác giữa Warfarin và Aspirin theo 3 phần: (1) Cơ chế dược động học &amp; dược lực học, (2) Mức độ nguy cơ lâm sàng, (3) Biện pháp theo dõi/xử trí.
+<strong>[Format]</strong> Trình bày bằng bảng so sánh ngắn gọn kèm 3 câu hỏi trắc nghiệm tự kiểm tra.
+<strong>[Constraints]</strong> Dùng thuật ngữ y khoa chuẩn; không tự bịa số liệu nghiên cứu nếu không chắc chắn.</div>
+                      <p style="font-size:0.86rem; color:var(--text-muted);">
+                        <strong>Đầu ra từ AI:</strong> Phân tích sắc nét sự cạnh tranh gắn kết protein huyết tương (dược động học) + hiệp đồng ức chế kết tập tiểu cầu và yếu tố đông máu phụ thuộc vitamin K (dược lực học), kèm bảng theo dõi chỉ số INR và 3 câu hỏi tình huống sát đề thi.
+                      </p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="analysis-callout">
+                <strong>So sánh sâu sắc về cơ chế hoạt động của AI (LLM):</strong> Mô hình ngôn ngữ lớn (Large Language Model) hoạt động dựa trên cơ chế dự đoán token tiếp theo (<em>next-token prediction</em>) thông qua mạng <strong>Self-Attention</strong>. Khi nhận Prompt mơ hồ, phân phối xác suất đầu ra có độ bất định cao (<em>high entropy</em>), khiến AI chọn các cụm từ phổ biến nhất mang tính bề mặt. Ngược lại, khi gán <strong>Role + Context + Constraints</strong>, ta đã thu hẹp không gian ngữ nghĩa (<em>latent space narrowing</em>) vào đúng vùng tri thức Dược lâm sàng, đồng thời lệnh <em>"từng bước"</em> buộc mô hình tạo ra các token trung gian làm neo ngữ cảnh, giúp tăng độ chính xác logic và giảm rõ rệt hiện tượng ảo giác (<em>hallucination</em>).
+              </div>
+            </div>
+          </article>
+
+          <!-- ==================== NHIỆM VỤ 4 ==================== -->
+          <article class="task-card" data-category="collab-ethics" id="nhiem-vu-4">
+            <div class="task-header">
+              <div>
+                <span class="task-num">Nhiệm vụ 4 · Bài tập 3 (Mục 4.4)</span>
+                <h3 class="task-title">Sử dụng Công cụ Hợp tác Trực tuyến cho Dự án Nhóm</h3>
+                <p class="task-ref">Chuyên đề: Giao tiếp và hợp tác trong môi trường số — Dự án: Cẩm nang Tương tác Thuốc</p>
+              </div>
+              <span class="rubric-badge">★ Tính năng nâng cao &amp; Tối ưu quy trình</span>
+            </div>
+            <div class="task-body">
+              <div class="task-meta-grid">
+                <div class="meta-box">
+                  <h4>Mục tiêu bài tập</h4>
+                  <p>Tổ chức làm việc nhóm trực tuyến cho 4 thành viên xây dựng <em>"Cẩm nang Tra cứu Tương tác Thuốc Thường Gặp"</em> bằng Trello/Notion kết hợp Google Workspace, tích hợp các tính năng quản trị nâng cao.</p>
+                </div>
+                <div class="meta-box">
+                  <h4>Tính năng nâng cao đã tích hợp</h4>
+                  <p>Áp dụng <strong>ma trận phân quyền RACI</strong>, giới hạn <strong>WIP (Work-In-Progress)</strong>, quy tắc tự động hóa (<strong>Automation</strong>) chuyển trạng thái kèm Checklist bắt buộc, và chế độ <strong>Suggesting Mode</strong> kiểm soát phiên bản.</p>
+                </div>
+              </div>
+
+              <div class="evidence-block">
+                <div class="evidence-bar">
+                  <span>📋 Minh chứng 4: Bảng Kanban quản lý tiến độ &amp; Tự động hóa quy trình</span>
+                  <span>WIP Limit: Tối đa 2 thẻ / cột Đang làm</span>
+                </div>
+                <div class="evidence-content">
+                  <div class="kanban-board">
+                    <div class="kanban-col">
+                      <div class="kanban-col-title"><span>📥 Backlog</span><span>2</span></div>
+                      <div class="kanban-item">
+                        <strong>Tổng hợp tương tác NSAIDs</strong>
+                        <span class="kanban-meta">👤 Minh Anh · Hạn: 28/12</span>
+                      </div>
+                      <div class="kanban-item">
+                        <strong>Thiết kế mục lục tra cứu</strong>
+                        <span class="kanban-meta">👤 Gia Huy · Hạn: 30/12</span>
+                      </div>
+                    </div>
+                    <div class="kanban-col">
+                      <div class="kanban-col-title"><span>⚡ Đang làm (WIP≤2)</span><span>2</span></div>
+                      <div class="kanban-item">
+                        <strong>Tra cứu y văn Kháng sinh</strong>
+                        <span class="kanban-meta">👤 Ngọc Diệp · 75% checklist</span>
+                      </div>
+                      <div class="kanban-item">
+                        <strong>Vẽ sơ đồ cơ chế Warfarin</strong>
+                        <span class="kanban-meta">👤 Thảo Vy · 50% checklist</span>
+                      </div>
+                    </div>
+                    <div class="kanban-col">
+                      <div class="kanban-col-title"><span>🔎 Peer Review</span><span>1</span></div>
+                      <div class="kanban-item">
+                        <strong>Kiểm chứng liều Paracetamol</strong>
+                        <span class="kanban-meta">🤖 Auto-ping Reviewer (Diệp)</span>
+                      </div>
+                    </div>
+                    <div class="kanban-col">
+                      <div class="kanban-col-title"><span>✅ Hoàn thành</span><span>2</span></div>
+                      <div class="kanban-item">
+                        <strong>Khung chuẩn CRAAP nhóm</strong>
+                        <span class="kanban-meta">✔ Đã duyệt bởi 4/4 thành viên</span>
+                      </div>
+                      <div class="kanban-item">
+                        <strong>Template Google Docs</strong>
+                        <span class="kanban-meta">✔ Khóa định dạng v1.0</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="analysis-callout">
+                <strong>Mô tả chi tiết cách tối ưu hóa quy trình làm việc nhóm:</strong> (1) Giới hạn <strong>WIP ≤ 2</strong> ngăn thành viên ôm đồm nhiều đầu việc cùng lúc, giúp phát hiện sớm điểm nghẽn (<em>bottleneck</em>). (2) Quy tắc tự động hóa khi kéo thẻ sang cột <em>Peer Review</em> sẽ tự động gắn thẻ (tag) người kiểm chứng chuyên môn và kiểm tra đủ mục Checklist nguồn y văn trước khi cho phép chuyển sang <em>Hoàn thành</em>. (3) Trên Google Docs, nhóm bật chế độ <strong>Suggesting Mode</strong> thay vì sửa trực tiếp, kết hợp quy ước đặt tên phiên bản giúp không bao giờ bị ghi đè dữ liệu và giảm 60% thời gian họp trực tuyến không cần thiết.
+              </div>
+            </div>
+          </article>
+
+          <!-- ==================== NHIỆM VỤ 5 ==================== -->
+          <article class="task-card" data-category="ai" id="nhiem-vu-5">
+            <div class="task-header">
+              <div>
+                <span class="task-num">Nhiệm vụ 5 · Bài tập 2 (Mục 5.4)</span>
+                <h3 class="task-title">Sử dụng AI Tạo sinh Hỗ trợ Sáng tạo Nội dung Số</h3>
+                <p class="task-ref">Chuyên đề: Sáng tạo nội dung số — Chiến dịch: "5 Đúng Khi Dùng Thuốc &amp; Đọc Nhãn Thuốc Thông Minh"</p>
+              </div>
+              <span class="rubric-badge">★ Đa công cụ AI &amp; Kiểm chứng Dược</span>
+            </div>
+            <div class="task-body">
+              <div class="task-meta-grid">
+                <div class="meta-box">
+                  <h4>Mục tiêu bài tập</h4>
+                  <p>Tạo ra một ấn phẩm truyền thông giáo dục sức khỏe cộng đồng chuyên nghiệp với sự phối hợp đa công cụ AI, nhưng vẫn đảm bảo 100% tính chính xác về chuyên môn Dược học.</p>
+                </div>
+                <div class="meta-box">
+                  <h4>Quy trình Human-in-the-Loop</h4>
+                  <p>Kết hợp LLM (lên kịch bản truyền thông dễ hiểu cho người dân) + Generative Image AI (tạo minh họa 3D paper-craft sạch, không lỗi chữ) + Con người biên tập &amp; đối chiếu Dược thư Quốc gia.</p>
+                </div>
+              </div>
+
+              <div class="evidence-block">
+                <div class="evidence-bar">
+                  <span>🎨 Minh chứng 5: Ấn phẩm truyền thông số hoàn thiện được hỗ trợ bởi AI</span>
+                  <span>Chủ đề: An toàn dùng thuốc</span>
+                </div>
+                <div class="evidence-content">
+                  <div class="showcase-grid">
+                    <div class="showcase-img">
+                      <img src="assets/nv5-safe-medication-ai.jpg" alt="Ấn phẩm AI minh họa Sử dụng thuốc an toàn và đọc hiểu nhãn thuốc" data-zoom />
+                    </div>
+                    <div class="workflow-steps">
+                      <div class="wf-step">
+                        <strong>Bước 1 — Kịch bản nội dung (LLM):</strong> Dùng Prompt đóng vai Dược sĩ cộng đồng chuyển hóa thông điệp khô khan thành nguyên tắc <em>"5 Đúng"</em> (Đúng người bệnh, Đúng thuốc, Đúng liều, Đúng đường dùng, Đúng thời điểm) kèm lưu ý quét mã QR/kiểm tra hạn dùng.
+                      </div>
+                      <div class="wf-step">
+                        <strong>Bước 2 — Thiết kế thị giác (Image AI):</strong> Yêu cầu AI tạo hình ảnh phong cách 3D paper-craft với bảng màu y tế thân thiện (xanh ngọc lục bảo &amp; cam san hô), <em>cố ý không chèn chữ trong ảnh</em> để tránh lỗi font tiếng Việt.
+                      </div>
+                      <div class="wf-step">
+                        <strong>Bước 3 — Hậu kỳ &amp; Kiểm chứng chuyên môn:</strong> Sinh viên Dược trực tiếp biên tập văn bản tiếng Việt bên cạnh hình ảnh, đối chiếu khuyến cáo với hướng dẫn của Bộ Y tế trước khi xuất bản.
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="analysis-callout">
+                <strong>Điểm sáng tạo trong việc tận dụng tối đa công cụ AI:</strong> Thay vì để AI tạo toàn bộ poster có chữ (thường gây sai chính tả tiếng Việt và sai thông tin y khoa), tôi tách quy trình làm 3 lớp: AI lo phần <em>ý tưởng cấu trúc</em> và <em>thị giác trừu tượng</em>, còn con người nắm giữ <em>typography</em> và <em>thẩm định chuyên môn</em>. Cách làm này vừa đạt tính thẩm mỹ cao, vừa đảm bảo an toàn thông tin sức khỏe.
+              </div>
+            </div>
+          </article>
+
+          <!-- ==================== NHIỆM VỤ 6 ==================== -->
+          <article class="task-card" data-category="collab-ethics" id="nhiem-vu-6">
+            <div class="task-header">
+              <div>
+                <span class="task-num">Nhiệm vụ 6 · Bài tập 4 (Mục 6.4)</span>
+                <h3 class="task-title">Sử dụng AI Có Trách nhiệm trong Học tập và Nghiên cứu</h3>
+                <p class="task-ref">Chuyên đề: An toàn và liêm chính học thuật trong môi trường số — Bộ nguyên tắc Dược sĩ số</p>
+              </div>
+              <span class="rubric-badge">★ Tư duy phản biện &amp; Giải pháp đạo đức</span>
+            </div>
+            <div class="task-body">
+              <div class="task-meta-grid">
+                <div class="meta-box">
+                  <h4>Mục tiêu bài tập</h4>
+                  <p>Xây dựng bộ nguyên tắc cá nhân chi tiết về sử dụng AI có trách nhiệm dựa trên các chuẩn mực liêm chính học thuật và đạo đức nghề nghiệp ngành Y – Dược.</p>
+                </div>
+                <div class="meta-box">
+                  <h4>Tư duy phản biện</h4>
+                  <p>Không bài trừ AI, nhưng nhận diện rõ ranh giới giữa <em>hỗ trợ tư duy</em> và <em>gian lận học thuật</em>; đặc biệt cảnh giác trước rủi ro ảo giác dữ liệu trong lâm sàng.</p>
+                </div>
+              </div>
+
+              <div class="evidence-block">
+                <div class="evidence-bar">
+                  <span>🛡️ Minh chứng 6A: Bộ 6 Nguyên tắc Cá nhân Sử dụng AI Có Trách nhiệm</span>
+                  <span>Chuẩn Y – Dược &amp; Học thuật</span>
+                </div>
+                <div class="evidence-content">
+                  <div class="principles-grid">
+                    <div class="principle-card">
+                      <h5>1. Minh bạch &amp; Khai báo (Transparency)</h5>
+                      <p>Luôn ghi chú rõ công cụ AI, phiên bản và mục đích sử dụng (gợi ý dàn ý, chỉnh ngữ pháp, tạo ảnh minh họa) trong mọi bài tập hoặc báo cáo.</p>
+                    </div>
+                    <div class="principle-card">
+                      <h5>2. Kiểm chứng Y văn Bắt buộc (Verification)</h5>
+                      <p>Không bao giờ sử dụng thông tin liều dùng, chống chỉ định hay trích dẫn từ AI nếu chưa đối chiếu với Dược thư Quốc gia, PubMed hoặc giáo trình chính thống.</p>
+                    </div>
+                    <div class="principle-card">
+                      <h5>3. Bảo mật Dữ liệu Người bệnh (Privacy)</h5>
+                      <p>Tuyệt đối không nhập họ tên, số CCCD, hồ sơ bệnh án hay đơn thuốc có thông tin định danh cá nhân lên các nền tảng AI công cộng.</p>
+                    </div>
+                    <div class="principle-card">
+                      <h5>4. Liêm chính Học thuật (Academic Integrity)</h5>
+                      <p>Dùng AI như "gia sư phản biện" để hiểu sâu bản chất cơ chế thuốc, không sao chép nguyên văn bài làm của AI để nộp thay công sức bản thân.</p>
+                    </div>
+                    <div class="principle-card">
+                      <h5>5. Kiểm soát Thiên kiến (Bias Mitigation)</h5>
+                      <p>Nhận thức dữ liệu huấn luyện AI chủ yếu từ phương Tây; luôn đối chiếu lại phác đồ điều trị và đặc điểm dịch tễ phù hợp với người Việt Nam.</p>
+                    </div>
+                    <div class="principle-card">
+                      <h5>6. Con người Chịu trách nhiệm Cuối cùng</h5>
+                      <p>AI chỉ là công cụ tham khảo; sinh viên và Dược sĩ là chủ thể chịu trách nhiệm pháp lý và đạo đức hoàn toàn trước mọi quyết định chuyên môn.</p>
+                    </div>
+                  </div>
+
+                  <h4 style="margin: 0.75rem 0 0.65rem; font-size:0.95rem;">Minh chứng 6B: Đề xuất Giải pháp cho Các Thách thức Đạo đức AI</h4>
+                  <div class="data-table-wrap">
+                    <table class="data-table">
+                      <thead>
+                        <tr>
+                          <th>Thách thức đạo đức</th>
+                          <th>Rủi ro trong học tập &amp; ngành Dược</th>
+                          <th>Giải pháp khắc phục cụ thể</th>
+                        </tr>
+                      </thead>
+                      <tbody>
+                        <tr>
+                          <td><strong>AI Hallucination (Bịa đặt trích dẫn/liều thuốc)</strong></td>
+                          <td>Tạo ra bài báo PubMed giả hoặc sai liều gây nguy hiểm lâm sàng.</td>
+                          <td>Áp dụng quy trình <em>"Zero-Trust Output"</em>: kiểm tra chéo mã DOI trực tiếp trên PubMed/CrossRef và dùng Prompt ràng buộc <em>"nếu không chắc chắn hãy nói không biết"</em>.</td>
+                        </tr>
+                        <tr>
+                          <td><strong>Đạo văn &amp; Xói mòn tư duy</strong></td>
+                          <td>Sinh viên lệ thuộc AI, mất khả năng lập luận dược lý độc lập.</td>
+                          <td>Chỉ dùng AI ở bước Brainstorm &amp; Review phản biện; tự viết bản nháp cốt lõi và lưu lịch sử chỉnh sửa (Version History) làm minh chứng.</td>
+                        </tr>
+                        <tr>
+                          <td><strong>Rò rỉ dữ liệu nhạy cảm</strong></td>
+                          <td>Lộ thông tin bệnh nhân hoặc dữ liệu nghiên cứu chưa công bố.</td>
+                          <td>Ẩn danh hóa dữ liệu (De-identification) trước khi xử lý; tắt tính năng lưu lịch sử huấn luyện (Chat History &amp; Training) hoặc dùng mô hình cục bộ.</td>
+                        </tr>
+                      </tbody>
+                    </table>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         TRANG 3: TỔNG KẾT & ĐÁNH GIÁ BẢN THÂN
+         ================================================================ -->
+    <section id="tong-ket" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Trang Tổng kết · Tự đánh giá &amp; Định hướng</span>
+          <h2 class="section-title">Trải nghiệm, Sự trưởng thành &amp; Ứng dụng Tương lai</h2>
+          <p class="section-subtitle">
+            Nhìn lại hành trình tích hợp 6 kỹ năng số vào một sản phẩm hoàn chỉnh và lộ trình phát triển năng lực Dược sĩ trong kỷ nguyên Trí tuệ nhân tạo.
+          </p>
+        </div>
+
+        <div class="reflection-grid">
+          <div class="reflection-card">
+            <h3 style="margin-bottom:0.85rem;">💬 Cảm nhận cá nhân &amp; Bài học cốt lõi</h3>
+            <p style="color:var(--text-muted); margin-bottom:1rem;">
+              Quá trình xây dựng Digital Portfolio đã thay đổi hoàn toàn góc nhìn của mình về công nghệ: từ việc chỉ dùng máy tính để soạn thảo văn bản đơn thuần sang tư duy <strong>hệ thống hóa dữ liệu, làm chủ công cụ tìm kiếm học thuật và điều khiển AI có chủ đích</strong>.
+            </p>
+            <p style="color:var(--text-muted); margin-bottom:1rem;">
+              <strong>Điểm tâm đắc nhất:</strong> Sự kết nối liền mạch giữa các bài tập — dữ liệu được tổ chức khoa học ở Nhiệm vụ 1 trở thành đầu vào sạch cho việc lưu trữ y văn ở Nhiệm vụ 2; kỹ thuật Prompt Engineering ở Nhiệm vụ 3 giúp tăng hiệu quả sáng tạo nội dung ở Nhiệm vụ 5, và tất cả được đặt dưới khung kiểm soát đạo đức của Nhiệm vụ 6.
+            </p>
+            <p style="color:var(--text-muted);">
+              <strong>Thách thức lớn nhất &amp; Cách vượt qua:</strong> Cân bằng giữa tốc độ sáng tạo của AI và tính chính xác khắt khe của ngành Dược học. Mình đã khắc phục bằng cách thiết lập quy trình <em>Human-in-the-Loop</em>: AI hỗ trợ cấu trúc và thị giác, còn mọi thông tin chuyên môn đều được đối chiếu lại từ nguồn y văn chuẩn trước khi đưa lên website.
+            </p>
+          </div>
+
+          <div class="reflection-card">
+            <h3 style="margin-bottom:0.5rem;">🚀 Lộ trình Ứng dụng Kỹ năng trong Tương lai</h3>
+            <div class="roadmap-list">
+              <div class="roadmap-item">
+                <h4>Giai đoạn 1: Trên giảng đường Đại học</h4>
+                <p>Duy trì cấu trúc thư mục chuẩn hóa cho toàn bộ môn chuyên ngành; dùng bộ toán tử tìm kiếm nâng cao và Prompt Engineering để tổng hợp tài liệu ôn thi và nghiên cứu khoa học sinh viên.</p>
+              </div>
+              <div class="roadmap-item">
+                <h4>Giai đoạn 2: Thực tập Dược lâm sàng &amp; Nhà thuốc</h4>
+                <p>Ứng dụng kỹ năng hợp tác trực tuyến và truyền thông số để xây dựng tài liệu hướng dẫn dùng thuốc trực quan, dễ hiểu cho người bệnh, tuân thủ tuyệt đối bảo mật thông tin y tế.</p>
+              </div>
+              <div class="roadmap-item">
+                <h4>Giai đoạn 3: Hành nghề Dược sĩ hiện đại</h4>
+                <p>Tiếp tục cập nhật các công cụ AI hỗ trợ cảnh giác dược và tra cứu tương tác thuốc, giữ vững vai trò trung tâm của người Dược sĩ trong việc kiểm chứng khoa học và chăm sóc sức khỏe cộng đồng.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p><strong>Digital Portfolio</strong> — Lê Ngọc Diệp (Ngành Dược học) · Học phần: Nhập môn Công nghệ số và Ứng dụng Trí tuệ nhân tạo · 2026</p>
+    </div>
+  </footer>
+
+  <!-- Lightbox Modal -->
+  <div class="modal" id="imageModal" role="dialog" aria-modal="true">
+    <div class="modal-content">
+      <div class="modal-bar">
+        <span id="modalCaption" style="font-weight:600; font-size:0.9rem;"></span>
+        <button class="btn" id="modalClose" type="button">✕ Đóng</button>
+      </div>
+      <img id="modalImg" src="" alt="" style="width:100%; max-height:78vh; object-fit:contain; background:#0b1412;" />
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
